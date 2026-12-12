@@ -55,8 +55,10 @@ theorem at the end of the file; no `set_option maxHeartbeats` above
 
 ## Publication policy
 
-No visibility change, tag, release, DOI, Palomar registration, or
-manuscript submission without explicit human authorization. The
+Submit to the Palomar registry as soon as the formalization passes its
+verification at a frozen commit (Chris, 12 December 2026). No other visibility
+change, tag, release, DOI or manuscript submission without explicit human
+authorization. The
 `docs/release-runbook.md` lists those human actions; agents prepare, humans
 execute.
 
@@ -69,3 +71,10 @@ review, proof graph, and consumed dependency pins are listed there. There is no
 separate paper repository. This formal repository is already Phase I/II/III
 complete; upstream proof files are for correspondence and maintenance, not a
 new theorem queue.
+
+## Repository split
+
+Lean only. Research notes live in the research repository and the manuscript in
+the paper repository. Lean starts from an audited whole-proof candidate of the
+research repository, and in the paper phase it is iterated with the manuscript
+until every statement, hypothesis and proof step agrees.
